@@ -42,7 +42,7 @@
 
         src = pkgs.fetchzip {
           url = "https://github.com/markushln/kiorg/releases/download/v${version}/kiorg-v${version}-x86_64-linux.zip";
-          hash = lib.fakeHash;
+          hash = "sha256-tCIw35nPLu5jy3cubtNlke+zEoUJQvSwrMHMp9ql8/0=";
         };
 
         nativeBuildInputs = with pkgs; [
