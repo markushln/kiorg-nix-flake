@@ -17,7 +17,7 @@
       pkgs = nixpkgs.legacyPackages.${system};
       lib = pkgs.lib;
 
-      version = "1.7.0";
+      version = "1.7.1";
 
       runtimeLibs = lib.makeLibraryPath (with pkgs; [
         wayland
