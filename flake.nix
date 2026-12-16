@@ -18,7 +18,7 @@
       pkgs = nixpkgs.legacyPackages.${system};
       lib = pkgs.lib;
 
-      version = "1.7.2";
+      version = "1.7.3";
 
       runtimeLibs = lib.makeLibraryPath (
         with pkgs;
